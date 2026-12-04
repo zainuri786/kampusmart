@@ -1,0 +1,5 @@
+# Abaikan file konfigurasi database lokal agar kredensial tidak bocor ke GitHub
+config/database.php
+
+# Abaikan file uji coba sementara
+test_koneksi.php
